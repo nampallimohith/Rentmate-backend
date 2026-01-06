@@ -1,0 +1,27 @@
+[CLEARED] 
+[2026-01-02 08:55:30] Raw Input: {"address":"Not Provided","age":18,"email":"shaik@gmail.com","gender":"pns","id":454774,"name":"shaik","password":"12345678","role":"roommate"}
+[2026-01-02 08:55:30] Decoded Data: Array
+(
+    [address] => Not Provided
+    [age] => 18
+    [email] => shaik@gmail.com
+    [gender] => pns
+    [id] => 454774
+    [name] => shaik
+    [password] => 12345678
+    [role] => roommate
+)
+
+[2026-01-02 08:55:46] Raw Input: {"address":"Not Provided","age":18,"email":"shaik@gmail.com","gender":"pns","id":28185,"name":"shaik","password":"12345678","role":"roommate"}
+[2026-01-02 08:55:46] Decoded Data: Array
+(
+    [address] => Not Provided
+    [age] => 18
+    [email] => shaik@gmail.com
+    [gender] => pns
+    [id] => 28185
+    [name] => shaik
+    [password] => 12345678
+    [role] => roommate
+)
+
